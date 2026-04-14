@@ -1,6 +1,6 @@
 import { Button } from '../Button';
 import { IconCurrency } from '../icons';
-import { TransactionItem } from '../TransactionItem';
+import { TransactionItem } from '../TransactionItema';
 import styles from './transactions.module.css';
 
 export const Transactions = () => {
